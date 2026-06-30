@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AsyncMessagingDemo.Contracts</AssemblyName>
+    <RootNamespace>AsyncMessagingDemo.Contracts</RootNamespace>
+  </PropertyGroup>
+</Project>
